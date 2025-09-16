@@ -56,7 +56,7 @@ def draw_boy(x: float, y: float):
     clear_canvas_now()
     boy.draw_now(x, y)
     grass.draw_now(400, 30)
-    delay(0.1)
+    delay(0.01)
 
 
 def move_tri_bottom():
@@ -92,10 +92,9 @@ def move_triangle():
 
 
 while True:
-    # move_rectangle()
+    move_rectangle()
     move_triangle()
-    # move_circle()
-    break
+    move_circle()
     pass
 
 
