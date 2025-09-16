@@ -3,17 +3,19 @@ from pico2d import *
 open_canvas()
 
 boy = load_image('character.png')
-
+grass = load_image('grass.png')
 
 def move_top():
     print('Moving Top')
-    for x in range(0,800, 5):
+    for x in range(0,780, 5):
         draw_boy(x, 550)
     pass
 
 
 def move_right():
     print('Moving Right')
+    for y in range(550, 0, -5):
+        draw_boy(780, y)
     pass
 
 
@@ -29,7 +31,7 @@ def move_left():
 
 def move_rectangle():
     print("move rectangle")
-    move_top()
+    # move_top()
     move_right()
     move_bottom()
     move_left()
@@ -49,6 +51,7 @@ def move_circle():
 def draw_boy(x: float, y: float):
     clear_canvas_now()
     boy.draw_now(x, y)
+    grass.draw_now(400, 30)
     delay(0.1)
 
 
