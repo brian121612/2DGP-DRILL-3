@@ -60,14 +60,19 @@ def draw_boy(x: float, y: float):
 
 
 def move_tri_bottom():
+    print('Moving Bottom')
+    for x in range (20, 780, 5):
+        draw_boy(x, 90)
     pass
 
 
 def move_tri_up():
+    print('Moving Up')
     pass
 
 
 def move_tri_down():
+    print('Moving Down')
     pass
 
 
