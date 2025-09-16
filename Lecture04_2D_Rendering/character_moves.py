@@ -7,31 +7,35 @@ grass = load_image('grass.png')
 
 def move_top():
     print('Moving Top')
-    for x in range(0,780, 5):
+    for x in range(20,780, 5):
         draw_boy(x, 550)
     pass
 
 
 def move_right():
     print('Moving Right')
-    for y in range(550, 0, -5):
+    for y in range(550, 90, -5):
         draw_boy(780, y)
     pass
 
 
 def move_bottom():
     print('Moving Bottom')
+    for x in range(780, 20, -5):
+        draw_boy(x, 90)
     pass
 
 
 def move_left():
     print('Moving Left')
+    for y in range(90, 550, 5):
+        draw_boy(20, y)
     pass
 
 
 def move_rectangle():
     print("move rectangle")
-    # move_top()
+    move_top()
     move_right()
     move_bottom()
     move_left()
