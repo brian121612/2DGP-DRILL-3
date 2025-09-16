@@ -68,6 +68,10 @@ def move_tri_bottom():
 
 def move_tri_up():
     print('Moving Up')
+    for i in range (0, 380, 5):
+        x = 780 - i
+        y = 90 + (460 / 380) * i
+        draw_boy(x, y)
     pass
 
 
@@ -77,7 +81,7 @@ def move_tri_down():
 
 
 def move_triangle():
-    move_tri_bottom()
+    # move_tri_bottom()
     move_tri_up()
     move_tri_down()
     pass
