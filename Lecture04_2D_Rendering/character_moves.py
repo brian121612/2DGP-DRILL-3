@@ -59,9 +59,29 @@ def draw_boy(x: float, y: float):
     delay(0.1)
 
 
+def move_tri_bottom():
+    pass
+
+
+def move_tri_up():
+    pass
+
+
+def move_tri_down():
+    pass
+
+
+def move_triangle():
+    move_tri_bottom()
+    move_tri_up()
+    move_tri_down()
+    pass
+
+
 while True:
+    # move_rectangle()
+    move_triangle()
     # move_circle()
-    move_rectangle()
     break
     pass
 
